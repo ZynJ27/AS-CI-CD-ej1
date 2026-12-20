@@ -10,3 +10,8 @@ class Wallet:
 
     def remove_balance(self, val):
         self.balance = self.balance - val
+        
+    def test_increasebalance_existing():
+        obj = Wallet(500)
+        obj.increase_balance()
+        assert obj.get_balance() == 1500
